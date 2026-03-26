@@ -118,7 +118,6 @@ export default function AdminApiKeyPage() {
         <div className="mt-6">
           <Button
             type="button"
-            variant="primary"
             onClick={() => void handleUpdateApiKey()}
             disabled={updatingApiKey}
           >
